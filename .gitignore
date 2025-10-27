@@ -1,0 +1,29 @@
+# PyCharm
+.idea/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Build and distribution
+build/
+dist/
+downloads/
+*.egg-info/
+
+# PyInstaller
+*.spec
+
+# Test and coverage
+.pytest_cache/
+.coverage
+allure-results/
+videos/
+
+# Logs
+*.log
